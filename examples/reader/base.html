@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雾下的潮间带 · 海岸手记</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f2e9;color:#1d3832;font:16px/1.65 "Microsoft YaHei",system-ui,sans-serif}
+main{max-width:1100px;margin:0 auto;padding:24px clamp(14px,4vw,54px) 56px}
+header,.meta,footer{display:flex;justify-content:space-between;align-items:center;gap:.7rem;flex-wrap:wrap}
+header{border-top:4px solid #1d3832;border-bottom:1px solid #85978c;padding:10px 0 14px;letter-spacing:.15em;font-weight:700}
+header>div:empty{display:none}
+header>div{letter-spacing:normal}
+header:has(details:not([open])){padding:0;min-height:calc(29px + 1.65em)}
+header details:not([open]){margin:0!important;padding:0 .5rem!important;background:transparent!important;border:0!important}
+header details>summary{min-height:44px;display:list-item}
+header>div:has(details[open]){flex:1 0 100%}
+header:has(details[open]){gap:.2rem;padding-bottom:0}
+header details[open]{margin:.25rem 0 .5rem!important}
+@media(max-width:32rem){header:has(details:not([open])) small{display:none}}
+small{font:600 .82rem/1.6 Consolas,monospace;letter-spacing:.07em}
+article{--tone-default:#163e36;color:var(--ink,#163e36);background:var(--paper,#fffdf7);margin-top:18px;border:1px solid #c4c9bd}
+.art{display:block;width:100%;height:auto}
+section{padding:clamp(17px,4vw,50px) clamp(15px,7vw,80px)}
+.meta{font-weight:700;font-size:.87rem;letter-spacing:.06em}
+h1{font:700 clamp(1.8rem,5vw,3.6rem)/1.23 SimSun,serif;letter-spacing:.04em;margin:.34em 0 .4em}
+p{font:normal var(--reading,1.125rem)/1.86 SimSun,serif;margin:0 0 .8em;overflow-wrap:anywhere}
+label,textarea,button{font:inherit}
+textarea{border:1px solid #667e71;width:100%;min-height:84px;display:block;background:#fffdf7;color:#1a3530;resize:vertical;margin:6px 0;padding:10px}
+button{color:#fff;background:#1a5044;padding:.5em .95em;min-height:44px;cursor:pointer;border:1px solid currentColor}
+:focus-visible{outline:3px solid #0063ad;outline-offset:3px}
+footer{margin-top:12px;font-size:.9rem}
+#notearea{margin-top:1.25rem;border-top:1px solid currentColor;padding-top:1.2rem}
+</style></head>
+<body><main><header><span>海岸手记</span><small>FIELD JOURNAL　/　07</small><div id="display-tools"></div></header>
+<article id="story">
+<svg viewBox="0 0 960 183" class="art" role="img" aria-label="夕阳下的潮间带和礁石">
+<defs><pattern id="tide" patternUnits="userSpaceOnUse" width="68" height="9"><path d="M2 4H39M44 4H56" stroke="#ebebcb" opacity=".6" stroke-width="1.3"/></pattern>
+<pattern id="stone" patternUnits="userSpaceOnUse" width="9" height="12" patternTransform="rotate(25)"><path d="M1 0V12" stroke="#a9b79e" stroke-width="1" opacity=".4"/></pattern></defs>
+<rect width="960" height="183" fill="#eccf9e"/><circle cx="640" cy="84" r="57" fill="#cb542f"/>
+<path d="M0 60L100 32L152 55L202 42L288 73L409 101H0M742 95L815 48L859 72L960 33V98" fill="#80988b"/>
+<path d="M0 85Q260 100 500 93T960 76V183H0" fill="#36635b"/><rect y="104" width="960" height="79" fill="url(#tide)"/>
+<path d="M607 101h70m-84 7h91m-73 10h79m-63 7h39m-56 10h85m-47 9h31" stroke="#f2bd79" stroke-width="3"/>
+<path id="rocks" d="M0 6L56 16L78 44L128 49L160 83L211 97L181 119L242 117L255 127L303 135L364 156L380 183H0ZM960 90L900 98L861 126L798 129L788 148L714 174L700 183H960Z" fill="#153c35"/><use href="#rocks" fill="url(#stone)"/>
+<path d="M430 51q9 -4 17 4q6 -11 17 -10m16 -17q6 1 10 6q6 -8 12 -6" fill="none" stroke="#263e34" stroke-width="2.8"/>
+</svg>
+<section><div class="meta"><span>冬季观察　·　潮汐</span><small>16:40　/　退潮</small></div>
+<h1>雾下的潮间带</h1>
+<p>退潮以后，礁石间留下许多浅浅的水洼。风掠过海面，海水起了细褶，洼里的水却很静，映着半边橘红色的天。</p>
+<p>我们沿着岩缝走了十几步，停在一片青苔前。等眼睛习惯了暗处的光，才看清躲在石头背后的一小群螃蟹。</p>
+<div id="notearea"><label for="note">随手记</label><textarea id="note" placeholder="这次阅读想记住什么？"></textarea>
+<footer><button id="bookmark" type="button" aria-pressed="false">标记已读</button><span id="state" role="status">未读</span></footer>
+</div></section></article></main>
+<script>
+const b=document.querySelector('#bookmark'),s=document.querySelector('#state');
+b.onclick=()=>{const read=b.getAttribute('aria-pressed')==='false';b.setAttribute('aria-pressed',String(read));s.textContent=read?'已读':'未读';b.textContent=read?'取消已读':'标记已读'};
+</script></body></html>

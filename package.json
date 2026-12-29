@@ -1,0 +1,20 @@
+{
+  "name": "html-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "在 Codex 中创建、优化和审查 HTML 网页，提供可选的实时预览与浏览器验收。",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node tools/reader.mjs serve",
+    "build": "node tools/reader.mjs build",
+    "install:skill": "node tools/install-skill.mjs",
+    "test": "node tools/reader.mjs test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "playwright": "1.66.1"
+  }
+}

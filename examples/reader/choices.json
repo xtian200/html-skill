@@ -1,0 +1,53 @@
+{
+  "key": "shore-read-v1",
+  "controls": [
+    {
+      "label": "正文字号",
+      "target": "story",
+      "kind": "range",
+      "default": 0,
+      "choices": [
+        {
+          "label": "标准",
+          "vars": {
+            "--reading": "1.125rem"
+          }
+        },
+        {
+          "label": "稍大",
+          "vars": {
+            "--reading": "1.25rem"
+          }
+        },
+        {
+          "label": "大字",
+          "vars": {
+            "--reading": "1.5rem"
+          }
+        }
+      ]
+    },
+    {
+      "label": "阅读配色",
+      "target": "story",
+      "kind": "select",
+      "default": 0,
+      "choices": [
+        {
+          "label": "纸白",
+          "vars": {
+            "--paper": "#fffdf7",
+            "--ink": "#163e36"
+          }
+        },
+        {
+          "label": "夜海",
+          "vars": {
+            "--paper": "#173b36",
+            "--ink": "#fff5dc"
+          }
+        }
+      ]
+    }
+  ]
+}
